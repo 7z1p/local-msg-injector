@@ -1,0 +1,12 @@
+{
+  "name": "Local Message Injector",
+  "description": "Render fake messages from any Discord user on your device, with an optional PC remote queue. Nothing is sent to Discord.",
+  "authors": [
+    {
+      "name": "killywilly"
+    }
+  ],
+  "version": "1.0.0",
+  "main": "index.js",
+  "hash": "cb49807481d60072641056af97269f1cade8f08bc5077d59f63f128016249742"
+}
